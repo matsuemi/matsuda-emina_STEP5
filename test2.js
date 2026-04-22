@@ -5,8 +5,7 @@ const button = document.getElementById("button");
 const bgColors = ['lightblue', 'lightgreen', 'lightcoral'];
 
 button.addEventListener("click", function () {
-    button.style.backgroundColor = bgColors[index];
-    button.style.color = "white";
+    document.body.style.backgroundColor = bgColors[index];
 
     index = (index + 1) % bgColors.length;
 });
